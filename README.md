@@ -4,9 +4,10 @@
 
 ## Find me at
 - [Linkedin](https://www.linkedin.com/in/theacebutler/)
-- [acbutler.dev](https://acbutler.dev)
-- [daily.dev/theace92](https://app.daily.dev/theace92)
-- [codemasteravi.substack](https://codemasteravi.substack.com)
+
+<!-- [acbutler.dev](https://acbutler.dev)-->
+<!-- [daily.dev/theace92](https://app.daily.dev/theace92) -->
+<!-- [codemasteravi.substack](https://codemasteravi.substack.com)-->
 
 ## Tech Stack
 
