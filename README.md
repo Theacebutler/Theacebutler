@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Avi Butler. Full-stack developer and student. Web apps, terminal tools and Neovim plugins.">
+  <img src="./assets/header-light.svg" width="100%" alt="theacebutler. Full-stack developer and student. Web apps, terminal tools and Neovim plugins.">
 </picture>
 
 Hi there, curious internet traveler 🥾 I like learning how things work under the hood, usually by building them myself. Most of what's here runs in a terminal.
