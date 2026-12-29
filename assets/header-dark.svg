@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-labelledby="t d">
+  <title id="t">theacebutler</title>
+  <desc id="d">A terminal prompt running whoami. It answers: theacebutler, full-stack developer and student. Web apps, terminal tools and Neovim plugins.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+    .caret { animation: blink 1.2s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="838" height="248" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="40" y="58" font-size="20" fill="#9198a1"><tspan fill="#7ee787">~ $</tspan> whoami</text>
+  <text x="38" y="130" font-size="60" font-weight="700" fill="#f0f6fc">theacebutler</text>
+  <rect class="caret" x="484" y="84" width="26" height="52" fill="#7ee787"/>
+  <text x="40" y="180" font-size="22" fill="#f0f6fc">Full-stack developer and student.</text>
+  <text x="40" y="212" font-size="22" fill="#9198a1">Web apps, terminal tools and Neovim plugins.</text>
+</svg>
