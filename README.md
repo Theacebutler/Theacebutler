@@ -45,11 +45,6 @@ I'm writing an HTTP server in every language I know. Two down:
 
 I've also made a [progress bar and spinner](https://github.com/Theacebutler/bash-pro-bar) in pure Bash, and a [tmux plugin](https://github.com/Theacebutler/tmux-resource-monitor) that shows a session's CPU and memory use.
 
-## Working with others
-
-- Reworked the [models and database layout](https://github.com/mst409/EntrepreneurSim/pull/15) in EntrepreneurSim
-- Reported [unreadable mixed Hebrew and English text](https://github.com/anomalyco/opencode/issues/72471) in opencode
-
 ## Toolbox
 
 - **Languages:** TypeScript, Go, Python, Lua, Bash
